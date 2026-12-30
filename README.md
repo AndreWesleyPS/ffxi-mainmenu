@@ -3,6 +3,8 @@
 A main menu on **Start**, in the style of the menus of FINAL FANTASY XI, made for the controller. For Ashita v4
 and XI on Anything.
 
+<img src="docs/screenshots/main-menu.jpg" alt="The main menu open on the Character category" width="800">
+
 `/addon load mainmenu` (or `/mainmenu` to open it without a controller).
 
 | Button | What it does |
